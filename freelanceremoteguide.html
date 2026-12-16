@@ -723,6 +723,35 @@ body{background:#fff;}
     margin:0;
     border-radius:10px;
   }
+
+  @media (max-width: 768px) {
+    .hero .wrap {
+        width: 100%;
+        max-width: 100%;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-grid > .reveal {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero h1 {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero .eyebrow {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
 }
 
 </style>
