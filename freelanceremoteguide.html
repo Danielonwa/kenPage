@@ -373,7 +373,7 @@ body{background:#fff;}
     font-weight: 500 !important;
 }
 .eyebrow{box-shadow:0 8px 22px rgba(215,38,30,.12);transform:rotate(-1deg);}
-.hero h1{font-size:clamp(40px,5.4vw,66px);letter-spacing:-.045em;line-height:1.02;text-wrap:balance;}
+.hero h1{font-size:clamp(40px,5.4vw,66px);letter-spacing:-.045em;line-height:1.2;text-wrap:balance;}
 .hero h1 .hl{display:inline;background:linear-gradient(transparent 62%,rgba(255,107,44,.22) 62%);color:var(--red);}
 .hero p.lead{font-size:18px;}
 .btn-primary{position:relative;overflow:hidden;isolation:isolate;border-radius:13px;background:linear-gradient(135deg,var(--red),var(--orange));box-shadow:0 8px 0 var(--red-dark),0 16px 32px rgba(215,38,30,.24);animation:ctaPulse 2.6s ease-in-out infinite;}
@@ -730,6 +730,26 @@ body{background:#fff;}
 
   .hero h1 {
     font-weight: 500 !important;
+}
+
+  /* Center only hero header elements */
+.hero-grid > .reveal.in > .eyebrow {
+    display: flex;
+    justify-content: center;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-grid > .reveal.in > h1,
+.hero-grid > .reveal.in > p.lead {
+    text-align: center;
+}
+
+.hero-grid > .reveal.in > .btn {
+    display: table;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 </style>
