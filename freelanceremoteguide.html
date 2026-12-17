@@ -795,6 +795,19 @@ body{background:#fff;}
     border-radius: 17px;
 }
 
+  @media(max-width: 900px) {
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero-grid .video-box {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
 /* Mobile sizing */
 @media(max-width: 600px) {
     .hero {
